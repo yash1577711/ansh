@@ -1,0 +1,174 @@
+/* Import Google Fonts first */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@500;600;700;800&display=swap');
+
+/* Tailwind CSS */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #FFFFFF;
+  color: #1A202C;
+  line-height: 1.6;
+  font-size: 16px;
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F3F4F6;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #4CAF4F;
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3d8b40;
+}
+
+/* Premium Button Styles */
+.btn-primary {
+  @apply bg-primary text-white px-6 py-3 rounded-lg font-semibold hover:bg-primary-dark transition-all duration-300 hover:shadow-soft-md active:scale-95;
+}
+
+.btn-primary-light {
+  @apply bg-primary text-white px-8 py-3 rounded-lg font-semibold hover:bg-primary-dark transition-all duration-300 hover:shadow-soft-md;
+}
+
+.btn-secondary {
+  @apply bg-light border-2 border-primary text-primary px-6 py-3 rounded-lg font-semibold hover:bg-primary hover:text-white transition-all duration-300 active:scale-95;
+}
+
+.btn-outline {
+  @apply border-2 border-primary text-primary px-6 py-3 rounded-lg font-semibold hover:bg-primary hover:text-white transition-all duration-300 hover:shadow-soft-md;
+}
+
+.btn-text {
+  @apply text-primary hover:text-primary-dark transition-colors duration-300 font-semibold;
+}
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+  line-height: 1.2;
+  color: #111827;
+}
+
+h1 {
+  font-size: 3.5rem;
+  letter-spacing: -0.02em;
+}
+
+h2 {
+  font-size: 2.5rem;
+  letter-spacing: -0.01em;
+}
+
+h3 {
+  font-size: 1.875rem;
+}
+
+/* Text Utilities */
+.text-gradient {
+  background: linear-gradient(135deg, #4CAF4F 0%, #3d8b40 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.text-accent {
+  color: #4CAF4F;
+}
+
+/* Card Styles */
+.card {
+  @apply bg-white rounded-xl border border-gray-100 transition-all duration-300;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.card:hover {
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.1);
+  transform: translateY(-4px);
+}
+
+.card-soft {
+  @apply bg-gray-50 rounded-xl p-6 border border-gray-100 transition-all duration-300;
+}
+
+/* Navbar */
+.navbar {
+  @apply fixed top-0 w-full bg-white z-50 border-b border-gray-100;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  backdrop-filter: blur(10px);
+}
+
+/* Form Input */
+.form-input {
+  @apply w-full px-4 py-3 bg-white border-2 border-gray-200 rounded-lg text-dark focus:border-primary focus:outline-none transition-all duration-300;
+}
+
+.form-input:focus {
+  box-shadow: 0 0 0 3px rgba(76, 175, 79, 0.1);
+}
+
+/* Smooth Transitions */
+button, a, input {
+  @apply transition-all duration-300;
+}
+
+/* Section Spacing */
+.section {
+  @apply py-16 sm:py-20 lg:py-24;
+}
+
+.section-sm {
+  @apply py-12 sm:py-16;
+}
+
+/* Container */
+.container-custom {
+  @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+}
+
+/* Badge */
+.badge {
+  @apply inline-flex items-center px-3 py-1 rounded-full text-sm font-semibold bg-green-50 text-primary;
+}
+
+/* Divider */
+.divider {
+  @apply border-t border-gray-200;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 2rem;
+  }
+  
+  h2 {
+    font-size: 1.5rem;
+  }
+  
+  h3 {
+    font-size: 1.25rem;
+  }
+}
